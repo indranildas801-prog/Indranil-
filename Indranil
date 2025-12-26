@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Indranil Das Biography</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+      color: #2c3e50;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2ecc71, #27ae60);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      animation: slideIn 2s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    section {
+      background-color: white;
+      padding: 25px;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    h2 {
+      color: #27ae60;
+      border-bottom: 2px solid #ecf0f1;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    .contact-info p {
+      margin: 5px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2ecc71;
+      color: white;
+      margin-top: 40px;
+    }
+
+    a {
+      color: #2980b9;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      header p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Indranil Das Biography</h1>
+    <p>10th Grade Student | Anime Enthusiast | Coder | Gamer</p>
+  </header>
+
+  <section>
+    <h2>Basic Information</h2>
+    <p><strong>Age:</strong> 16</p>
+    <p><strong>Birth Date:</strong> 2nd June 2009</p>
+    <p><strong>Class:</strong> 10th</p>
+  </section>
+
+  <section>
+    <h2>Hobbies</h2>
+    <ul>
+      <li>Playing Football</li>
+      <li>Playing Badminton</li>
+      <li>Python</li>
+      <li>Watching Football (Favorite)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills & Services</h2>
+    <ul>
+      <li>Video Editing: ₹100–₹300</li>
+      <li>Photo Editing: ₹50–₹100</li>
+      <li>Logo Design: ₹50</li>
+      <li>Banner Design: ₹80</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Languages Known</h2>
+    <p>Sanskrit, Bengali, Hindi, English, Spanish</p>
+  </section>
+
+  <section>
+    <h2>Anime Enthusiast</h2>
+    <p>Completed over 800 anime series!</p>
+  </section>
+
+  <section>
+    <h2>Gaming Interests</h2>
+    <ul>
+      <li>Efootball</li>
+      <li>Pokémon Unite</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Inspiration</h2>
+    <p>My biggest inspiration is <strong>Leo Messi</strong> — a symbol of passion, humility, and greatness.</p>
+  </section>
+
+  <section>
+    <h2>Location</h2>
+    <p>I live in <strong>Kolkata, West Bengal, India</strong>.</p>
+    <p><a href="https://www.google.com/maps/place/Kolkata,+West+Bengal,+India" target="_blank">View on Google Maps</a></p>
+  </section>
+
+  <section class="contact-info">
+    <h2>Contact Information</h2>
+    <p><strong>Phone:</strong> 8481947133</p>
+    <p><strong>Email:</strong> <a href="mailto:Indranildas@gmail.com">Indranildas@gmail.com</a></p>
+    <p><strong>Instagram:</strong> <a href="https://instagram.com/my_name_is_indrojit" target="_blank">@my_name_is_indrojit</a></p>
+    <p><strong>Telegram:</strong> <a href="https://t.me/The_indranil_14" target="_blank">@The_indranil_14</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Indranil Das. All rights reserved.
+  </footer>
+
+</body>
+</html>
